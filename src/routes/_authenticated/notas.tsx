@@ -193,7 +193,7 @@ function StudyPage() {
                             livro: note.verse.book.slug,
                             capitulo: String(note.verse.chapter),
                           }}
-                          hash={`v${note.verse.verse}`}
+                          hash={`versiculo-${note.verse.verse}`}
                           className="text-xs font-semibold text-primary hover:underline"
                         >
                           {formatReference(note.verse.book, note.verse.chapter, note.verse.verse)}
@@ -340,7 +340,7 @@ function SavedVerseCard({
         <Link
           to="/biblia/$livro/$capitulo"
           params={{ livro: saved.verse.book.slug, capitulo: String(saved.verse.chapter) }}
-          hash={`v${saved.verse.verse}`}
+          hash={`versiculo-${saved.verse.verse}`}
           className="text-sm font-semibold text-primary hover:underline"
         >
           {formatReference(saved.verse.book, saved.verse.chapter, saved.verse.verse)}
@@ -359,7 +359,7 @@ function SavedVerseCard({
       <Link
         to="/biblia/$livro/$capitulo"
         params={{ livro: saved.verse.book.slug, capitulo: String(saved.verse.chapter) }}
-        hash={`v${saved.verse.verse}`}
+        hash={`versiculo-${saved.verse.verse}`}
         className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-primary hover:underline"
       >
         Ler no contexto <BookOpen className="size-3.5" />

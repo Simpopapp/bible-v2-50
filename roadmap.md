@@ -1,11 +1,9 @@
-# Trabalho atual
+# Trabalho atual — projeto 2
 
-- [x] Fundação Cloud e importação validada da Bíblia Livre.
-- [x] Identidade Selah, home e biblioteca dos 66 livros.
-- [x] Leitor completo com navegação e preferências.
-- [x] Busca real com filtros e links para versículos.
-- [x] Conta, notas, favoritos, destaques e continuação.
-- [x] Planos de leitura com progresso.
-- [x] Verificação final em testes e navegador.
+- [x] Diagnóstico e três pilares do remix.
+- [ ] Restaurar os textos bíblicos no Lovable Cloud do remix.
+- [ ] Temas, leitura paralela, memorização e estudo guiado.
+- [ ] Integrar início, navegação e leitor; corrigir links pessoais.
+- [ ] Testes, navegador e verificação final.
 
-Fonte detalhada e gates: `.opencode/roadmap-proj1.md`.
+Gates detalhados: `.opencode/roadmap-proj2.md`.

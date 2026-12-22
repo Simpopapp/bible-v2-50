@@ -40,7 +40,7 @@ Can you help me with the following actions:
 
 ## Arquitetura e Ambiente
 - Keep pages in TanStack Start file routes and privileged reads/writes in `src/lib/*.functions.ts`; this preserves SSR and keeps session checks on the server.
-- Store Bible text and personal study records in Lovable Cloud; keep only the 66-book catalog and editorial plans in code so the published runtime never depends on source files.
+- Store Bible text and personal study records in Lovable Cloud; keep only the 66-book catalog and editorial plans/references/questions in code so the published runtime never depends on source files.
 - Keep visual reading preferences on the device and account-owned study data behind session middleware and RLS; this separates presentation choices from private records.
 ## Verificação e Qualidade
 - Cover canon navigation, text normalization and plan progress with Vitest; these rules must remain correct independently of the UI.

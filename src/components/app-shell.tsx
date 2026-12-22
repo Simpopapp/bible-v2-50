@@ -3,6 +3,7 @@ import {
   BookOpen,
   CalendarDays,
   Home,
+  Compass,
   Library,
   LogOut,
   Moon,
@@ -28,13 +29,14 @@ import { useReadingPreferences } from "@/hooks/use-reading-preferences";
 import { cn } from "@/lib/utils";
 
 const navigation: Array<{
-  to: "/" | "/biblia" | "/busca" | "/planos" | "/notas";
+  to: "/" | "/biblia" | "/busca" | "/planos" | "/notas" | "/ferramentas";
   label: string;
   icon: LucideIcon;
 }> = [
   { to: "/", label: "Início", icon: Home },
   { to: "/biblia", label: "Bíblia", icon: Library },
   { to: "/busca", label: "Busca", icon: Search },
+  { to: "/ferramentas", label: "Ferramentas", icon: Compass },
   { to: "/planos", label: "Planos", icon: CalendarDays },
   { to: "/notas", label: "Notas", icon: NotebookPen },
 ];
@@ -47,6 +49,11 @@ const pageNames: Record<string, string> = {
   "/notas": "Meu estudo",
   "/entrar": "Entrar no Selah",
   "/sobre": "Sobre o Selah",
+  "/ferramentas": "Ferramentas de estudo",
+  "/temas": "Temas para a vida",
+  "/paralelos": "Leitura paralela",
+  "/memorizar": "Guardar na memória",
+  "/estudo": "Estudo guiado",
 };
 
 export function AppShell({ children }: { children: ReactNode }) {
@@ -58,7 +65,7 @@ export function AppShell({ children }: { children: ReactNode }) {
     ? "Leitura bíblica"
     : (pageNames[pathname] ?? "Selah");
 
-  const isActive = (to: string) => (to === "/" ? pathname === "/" : pathname.startsWith(to));
+  const isActive = (to: string) => to === "/" ? pathname === "/" : to === "/ferramentas" ? ["/ferramentas", "/temas", "/paralelos", "/memorizar", "/estudo"].includes(pathname) : pathname.startsWith(to);
 
   return (
     <div className="min-h-screen bg-background" data-app-ready={hydrated ? "true" : undefined}>
@@ -207,7 +214,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         className="fixed inset-x-3 bottom-3 z-40 grid grid-cols-5 rounded-2xl border border-border bg-card/95 p-1.5 shadow-xl backdrop-blur-xl lg:hidden"
         aria-label="Navegação móvel"
       >
-        {navigation.map((item) => (
+        {navigation.filter(item => item.to !== "/busca").map((item) => (
           <Link
             key={item.to}
             to={item.to}

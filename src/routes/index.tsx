@@ -12,6 +12,7 @@ import {
   Sparkles,
 } from "lucide-react";
 
+import { ToolCards } from "@/components/study-tools";
 import { RouteError, RouteNotFound } from "@/components/route-states";
 import { useAuth } from "@/hooks/use-auth";
 import { dailyVerseQueryOptions } from "@/lib/queries";
@@ -154,50 +155,13 @@ function HomePage() {
       <section className="mt-10" aria-labelledby="atalhos-title">
         <div className="mb-4 flex items-end justify-between">
           <div>
-            <p className="eyebrow text-gold">Continue explorando</p>
+            <p className="eyebrow text-gold">Ferramentas para aprofundar</p>
             <h2 id="atalhos-title" className="mt-2 font-serif text-3xl">
-              O que você procura?
+              Da leitura à descoberta
             </h2>
           </div>
         </div>
-        <div className="grid gap-3 sm:grid-cols-3">
-          {[
-            {
-              to: "/biblia" as const,
-              icon: Library,
-              title: "Explorar os livros",
-              text: "Todos os 66 livros, de Gênesis a Apocalipse.",
-            },
-            {
-              to: "/busca" as const,
-              icon: Search,
-              title: "Encontrar uma passagem",
-              text: "Busque por palavra, tema ou expressão.",
-            },
-            {
-              to: "/planos" as const,
-              icon: CalendarDays,
-              title: "Criar um ritmo",
-              text: "Roteiros curtos para ler com continuidade.",
-            },
-          ].map((item) => (
-            <Link
-              key={item.to}
-              to={item.to}
-              className="paper-card group rounded-2xl p-5 transition-all hover:-translate-y-0.5 hover:border-primary/25"
-            >
-              <div className="flex items-center justify-between">
-                <item.icon className="size-5 text-gold" strokeWidth={1.6} aria-hidden="true" />
-                <ArrowRight
-                  className="size-4 text-muted-foreground transition-transform group-hover:translate-x-1"
-                  aria-hidden="true"
-                />
-              </div>
-              <h3 className="mt-5 font-serif text-xl font-semibold">{item.title}</h3>
-              <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">{item.text}</p>
-            </Link>
-          ))}
-        </div>
+        <ToolCards />
       </section>
 
       <section className="mt-10 grid gap-5 lg:grid-cols-[1.2fr_0.8fr]">

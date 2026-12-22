@@ -176,6 +176,11 @@ function BibleReaderPage() {
           <ArrowLeft className="size-3.5" /> Biblioteca
         </Link>
 
+        <div className="mt-4 flex flex-wrap gap-3">
+          <Link to="/estudo" search={{ livro: book.slug, capitulo: chapter }} className="inline-flex min-h-11 items-center gap-2 rounded-xl border bg-card px-4 text-xs font-semibold text-primary hover:bg-accent"><NotebookPen className="size-4" /> Estudar este capítulo</Link>
+          <Link to="/paralelos" search={{ livroA: book.slug, capA: chapter, livroB: "joao", capB: 1 }} className="inline-flex min-h-11 items-center rounded-xl border bg-card px-4 text-xs font-semibold text-primary hover:bg-accent">Comparar com outra passagem</Link>
+        </div>
+
         <header className="mt-5 rounded-2xl border border-border bg-card p-4 shadow-xs sm:p-5">
           <div className="flex flex-col gap-4 md:flex-row md:items-center">
             <div className="grid min-w-0 flex-1 grid-cols-[minmax(0,1fr)_110px] gap-3">

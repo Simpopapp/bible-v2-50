@@ -13,8 +13,13 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as BuscaRouteImport } from './routes/busca'
 import { Route as EntrarRouteImport } from './routes/entrar'
+import { Route as EstudoRouteImport } from './routes/estudo'
+import { Route as FerramentasRouteImport } from './routes/ferramentas'
+import { Route as MemorizarRouteImport } from './routes/memorizar'
+import { Route as ParalelosRouteImport } from './routes/paralelos'
 import { Route as PlanosRouteImport } from './routes/planos'
 import { Route as SobreRouteImport } from './routes/sobre'
+import { Route as TemasRouteImport } from './routes/temas'
 import { Route as AuthenticatedNotasRouteImport } from './routes/_authenticated/notas'
 import { Route as BibliaIndexRouteImport } from './routes/biblia/index'
 import { Route as BibliaLivroCapituloRouteImport } from './routes/biblia/$livro/$capitulo'
@@ -38,6 +43,26 @@ const EntrarRoute = EntrarRouteImport.update({
   path: '/entrar',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EstudoRoute = EstudoRouteImport.update({
+  id: '/estudo',
+  path: '/estudo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FerramentasRoute = FerramentasRouteImport.update({
+  id: '/ferramentas',
+  path: '/ferramentas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MemorizarRoute = MemorizarRouteImport.update({
+  id: '/memorizar',
+  path: '/memorizar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ParalelosRoute = ParalelosRouteImport.update({
+  id: '/paralelos',
+  path: '/paralelos',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PlanosRoute = PlanosRouteImport.update({
   id: '/planos',
   path: '/planos',
@@ -46,6 +71,11 @@ const PlanosRoute = PlanosRouteImport.update({
 const SobreRoute = SobreRouteImport.update({
   id: '/sobre',
   path: '/sobre',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TemasRoute = TemasRouteImport.update({
+  id: '/temas',
+  path: '/temas',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthenticatedNotasRoute = AuthenticatedNotasRouteImport.update({
@@ -68,8 +98,13 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/busca': typeof BuscaRoute
   '/entrar': typeof EntrarRoute
+  '/estudo': typeof EstudoRoute
+  '/ferramentas': typeof FerramentasRoute
+  '/memorizar': typeof MemorizarRoute
+  '/paralelos': typeof ParalelosRoute
   '/planos': typeof PlanosRoute
   '/sobre': typeof SobreRoute
+  '/temas': typeof TemasRoute
   '/notas': typeof AuthenticatedNotasRoute
   '/biblia/': typeof BibliaIndexRoute
   '/biblia/$livro/$capitulo': typeof BibliaLivroCapituloRoute
@@ -78,8 +113,13 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/busca': typeof BuscaRoute
   '/entrar': typeof EntrarRoute
+  '/estudo': typeof EstudoRoute
+  '/ferramentas': typeof FerramentasRoute
+  '/memorizar': typeof MemorizarRoute
+  '/paralelos': typeof ParalelosRoute
   '/planos': typeof PlanosRoute
   '/sobre': typeof SobreRoute
+  '/temas': typeof TemasRoute
   '/notas': typeof AuthenticatedNotasRoute
   '/biblia': typeof BibliaIndexRoute
   '/biblia/$livro/$capitulo': typeof BibliaLivroCapituloRoute
@@ -90,8 +130,13 @@ export interface FileRoutesById {
   '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
   '/busca': typeof BuscaRoute
   '/entrar': typeof EntrarRoute
+  '/estudo': typeof EstudoRoute
+  '/ferramentas': typeof FerramentasRoute
+  '/memorizar': typeof MemorizarRoute
+  '/paralelos': typeof ParalelosRoute
   '/planos': typeof PlanosRoute
   '/sobre': typeof SobreRoute
+  '/temas': typeof TemasRoute
   '/_authenticated/notas': typeof AuthenticatedNotasRoute
   '/biblia/': typeof BibliaIndexRoute
   '/biblia/$livro/$capitulo': typeof BibliaLivroCapituloRoute
@@ -102,8 +147,13 @@ export interface FileRouteTypes {
     | '/'
     | '/busca'
     | '/entrar'
+    | '/estudo'
+    | '/ferramentas'
+    | '/memorizar'
+    | '/paralelos'
     | '/planos'
     | '/sobre'
+    | '/temas'
     | '/notas'
     | '/biblia/'
     | '/biblia/$livro/$capitulo'
@@ -112,8 +162,13 @@ export interface FileRouteTypes {
     | '/'
     | '/busca'
     | '/entrar'
+    | '/estudo'
+    | '/ferramentas'
+    | '/memorizar'
+    | '/paralelos'
     | '/planos'
     | '/sobre'
+    | '/temas'
     | '/notas'
     | '/biblia'
     | '/biblia/$livro/$capitulo'
@@ -123,8 +178,13 @@ export interface FileRouteTypes {
     | '/_authenticated'
     | '/busca'
     | '/entrar'
+    | '/estudo'
+    | '/ferramentas'
+    | '/memorizar'
+    | '/paralelos'
     | '/planos'
     | '/sobre'
+    | '/temas'
     | '/_authenticated/notas'
     | '/biblia/'
     | '/biblia/$livro/$capitulo'
@@ -135,8 +195,13 @@ export interface RootRouteChildren {
   AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
   BuscaRoute: typeof BuscaRoute
   EntrarRoute: typeof EntrarRoute
+  EstudoRoute: typeof EstudoRoute
+  FerramentasRoute: typeof FerramentasRoute
+  MemorizarRoute: typeof MemorizarRoute
+  ParalelosRoute: typeof ParalelosRoute
   PlanosRoute: typeof PlanosRoute
   SobreRoute: typeof SobreRoute
+  TemasRoute: typeof TemasRoute
   BibliaIndexRoute: typeof BibliaIndexRoute
   BibliaLivroCapituloRoute: typeof BibliaLivroCapituloRoute
 }
@@ -171,6 +236,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EntrarRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/estudo': {
+      id: '/estudo'
+      path: '/estudo'
+      fullPath: '/estudo'
+      preLoaderRoute: typeof EstudoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ferramentas': {
+      id: '/ferramentas'
+      path: '/ferramentas'
+      fullPath: '/ferramentas'
+      preLoaderRoute: typeof FerramentasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/memorizar': {
+      id: '/memorizar'
+      path: '/memorizar'
+      fullPath: '/memorizar'
+      preLoaderRoute: typeof MemorizarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/paralelos': {
+      id: '/paralelos'
+      path: '/paralelos'
+      fullPath: '/paralelos'
+      preLoaderRoute: typeof ParalelosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/planos': {
       id: '/planos'
       path: '/planos'
@@ -183,6 +276,13 @@ declare module '@tanstack/react-router' {
       path: '/sobre'
       fullPath: '/sobre'
       preLoaderRoute: typeof SobreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/temas': {
+      id: '/temas'
+      path: '/temas'
+      fullPath: '/temas'
+      preLoaderRoute: typeof TemasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_authenticated/notas': {
@@ -225,8 +325,13 @@ const rootRouteChildren: RootRouteChildren = {
   AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
   BuscaRoute: BuscaRoute,
   EntrarRoute: EntrarRoute,
+  EstudoRoute: EstudoRoute,
+  FerramentasRoute: FerramentasRoute,
+  MemorizarRoute: MemorizarRoute,
+  ParalelosRoute: ParalelosRoute,
   PlanosRoute: PlanosRoute,
   SobreRoute: SobreRoute,
+  TemasRoute: TemasRoute,
   BibliaIndexRoute: BibliaIndexRoute,
   BibliaLivroCapituloRoute: BibliaLivroCapituloRoute,
 }
