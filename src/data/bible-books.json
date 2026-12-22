@@ -1,0 +1,596 @@
+[
+  {
+    "id": 1,
+    "slug": "genesis",
+    "name": "Gênesis",
+    "abbreviation": "Gn",
+    "testament": "old",
+    "chapters": 50,
+    "verse_count": 1533
+  },
+  {
+    "id": 2,
+    "slug": "exodo",
+    "name": "Êxodo",
+    "abbreviation": "Êx",
+    "testament": "old",
+    "chapters": 40,
+    "verse_count": 1213
+  },
+  {
+    "id": 3,
+    "slug": "levitico",
+    "name": "Levítico",
+    "abbreviation": "Lv",
+    "testament": "old",
+    "chapters": 27,
+    "verse_count": 859
+  },
+  {
+    "id": 4,
+    "slug": "numeros",
+    "name": "Números",
+    "abbreviation": "Nm",
+    "testament": "old",
+    "chapters": 36,
+    "verse_count": 1288
+  },
+  {
+    "id": 5,
+    "slug": "deuteronomio",
+    "name": "Deuteronômio",
+    "abbreviation": "Dt",
+    "testament": "old",
+    "chapters": 34,
+    "verse_count": 959
+  },
+  {
+    "id": 6,
+    "slug": "josue",
+    "name": "Josué",
+    "abbreviation": "Js",
+    "testament": "old",
+    "chapters": 24,
+    "verse_count": 658
+  },
+  {
+    "id": 7,
+    "slug": "juizes",
+    "name": "Juízes",
+    "abbreviation": "Jz",
+    "testament": "old",
+    "chapters": 21,
+    "verse_count": 618
+  },
+  {
+    "id": 8,
+    "slug": "rute",
+    "name": "Rute",
+    "abbreviation": "Rt",
+    "testament": "old",
+    "chapters": 4,
+    "verse_count": 85
+  },
+  {
+    "id": 9,
+    "slug": "1-samuel",
+    "name": "1 Samuel",
+    "abbreviation": "1Sm",
+    "testament": "old",
+    "chapters": 31,
+    "verse_count": 810
+  },
+  {
+    "id": 10,
+    "slug": "2-samuel",
+    "name": "2 Samuel",
+    "abbreviation": "2Sm",
+    "testament": "old",
+    "chapters": 24,
+    "verse_count": 695
+  },
+  {
+    "id": 11,
+    "slug": "1-reis",
+    "name": "1 Reis",
+    "abbreviation": "1Rs",
+    "testament": "old",
+    "chapters": 22,
+    "verse_count": 816
+  },
+  {
+    "id": 12,
+    "slug": "2-reis",
+    "name": "2 Reis",
+    "abbreviation": "2Rs",
+    "testament": "old",
+    "chapters": 25,
+    "verse_count": 719
+  },
+  {
+    "id": 13,
+    "slug": "1-cronicas",
+    "name": "1 Crônicas",
+    "abbreviation": "1Cr",
+    "testament": "old",
+    "chapters": 29,
+    "verse_count": 942
+  },
+  {
+    "id": 14,
+    "slug": "2-cronicas",
+    "name": "2 Crônicas",
+    "abbreviation": "2Cr",
+    "testament": "old",
+    "chapters": 36,
+    "verse_count": 822
+  },
+  {
+    "id": 15,
+    "slug": "esdras",
+    "name": "Esdras",
+    "abbreviation": "Ed",
+    "testament": "old",
+    "chapters": 10,
+    "verse_count": 280
+  },
+  {
+    "id": 16,
+    "slug": "neemias",
+    "name": "Neemias",
+    "abbreviation": "Ne",
+    "testament": "old",
+    "chapters": 13,
+    "verse_count": 406
+  },
+  {
+    "id": 17,
+    "slug": "ester",
+    "name": "Ester",
+    "abbreviation": "Et",
+    "testament": "old",
+    "chapters": 10,
+    "verse_count": 167
+  },
+  {
+    "id": 18,
+    "slug": "jo",
+    "name": "Jó",
+    "abbreviation": "Jó",
+    "testament": "old",
+    "chapters": 42,
+    "verse_count": 1070
+  },
+  {
+    "id": 19,
+    "slug": "salmos",
+    "name": "Salmos",
+    "abbreviation": "Sl",
+    "testament": "old",
+    "chapters": 150,
+    "verse_count": 2461
+  },
+  {
+    "id": 20,
+    "slug": "proverbios",
+    "name": "Provérbios",
+    "abbreviation": "Pv",
+    "testament": "old",
+    "chapters": 31,
+    "verse_count": 915
+  },
+  {
+    "id": 21,
+    "slug": "eclesiastes",
+    "name": "Eclesiastes",
+    "abbreviation": "Ec",
+    "testament": "old",
+    "chapters": 12,
+    "verse_count": 222
+  },
+  {
+    "id": 22,
+    "slug": "cantares",
+    "name": "Cantares",
+    "abbreviation": "Ct",
+    "testament": "old",
+    "chapters": 8,
+    "verse_count": 117
+  },
+  {
+    "id": 23,
+    "slug": "isaias",
+    "name": "Isaías",
+    "abbreviation": "Is",
+    "testament": "old",
+    "chapters": 66,
+    "verse_count": 1292
+  },
+  {
+    "id": 24,
+    "slug": "jeremias",
+    "name": "Jeremias",
+    "abbreviation": "Jr",
+    "testament": "old",
+    "chapters": 52,
+    "verse_count": 1364
+  },
+  {
+    "id": 25,
+    "slug": "lamentacoes",
+    "name": "Lamentações",
+    "abbreviation": "Lm",
+    "testament": "old",
+    "chapters": 5,
+    "verse_count": 154
+  },
+  {
+    "id": 26,
+    "slug": "ezequiel",
+    "name": "Ezequiel",
+    "abbreviation": "Ez",
+    "testament": "old",
+    "chapters": 48,
+    "verse_count": 1273
+  },
+  {
+    "id": 27,
+    "slug": "daniel",
+    "name": "Daniel",
+    "abbreviation": "Dn",
+    "testament": "old",
+    "chapters": 12,
+    "verse_count": 357
+  },
+  {
+    "id": 28,
+    "slug": "oseias",
+    "name": "Oseias",
+    "abbreviation": "Os",
+    "testament": "old",
+    "chapters": 14,
+    "verse_count": 197
+  },
+  {
+    "id": 29,
+    "slug": "joel",
+    "name": "Joel",
+    "abbreviation": "Jl",
+    "testament": "old",
+    "chapters": 3,
+    "verse_count": 73
+  },
+  {
+    "id": 30,
+    "slug": "amos",
+    "name": "Amós",
+    "abbreviation": "Am",
+    "testament": "old",
+    "chapters": 9,
+    "verse_count": 146
+  },
+  {
+    "id": 31,
+    "slug": "obadias",
+    "name": "Obadias",
+    "abbreviation": "Ob",
+    "testament": "old",
+    "chapters": 1,
+    "verse_count": 21
+  },
+  {
+    "id": 32,
+    "slug": "jonas",
+    "name": "Jonas",
+    "abbreviation": "Jn",
+    "testament": "old",
+    "chapters": 4,
+    "verse_count": 48
+  },
+  {
+    "id": 33,
+    "slug": "miqueias",
+    "name": "Miqueias",
+    "abbreviation": "Mq",
+    "testament": "old",
+    "chapters": 7,
+    "verse_count": 105
+  },
+  {
+    "id": 34,
+    "slug": "naum",
+    "name": "Naum",
+    "abbreviation": "Na",
+    "testament": "old",
+    "chapters": 3,
+    "verse_count": 47
+  },
+  {
+    "id": 35,
+    "slug": "habacuque",
+    "name": "Habacuque",
+    "abbreviation": "Hc",
+    "testament": "old",
+    "chapters": 3,
+    "verse_count": 56
+  },
+  {
+    "id": 36,
+    "slug": "sofonias",
+    "name": "Sofonias",
+    "abbreviation": "Sf",
+    "testament": "old",
+    "chapters": 3,
+    "verse_count": 53
+  },
+  {
+    "id": 37,
+    "slug": "ageu",
+    "name": "Ageu",
+    "abbreviation": "Ag",
+    "testament": "old",
+    "chapters": 2,
+    "verse_count": 38
+  },
+  {
+    "id": 38,
+    "slug": "zacarias",
+    "name": "Zacarias",
+    "abbreviation": "Zc",
+    "testament": "old",
+    "chapters": 14,
+    "verse_count": 211
+  },
+  {
+    "id": 39,
+    "slug": "malaquias",
+    "name": "Malaquias",
+    "abbreviation": "Ml",
+    "testament": "old",
+    "chapters": 4,
+    "verse_count": 55
+  },
+  {
+    "id": 40,
+    "slug": "mateus",
+    "name": "Mateus",
+    "abbreviation": "Mt",
+    "testament": "new",
+    "chapters": 28,
+    "verse_count": 1071
+  },
+  {
+    "id": 41,
+    "slug": "marcos",
+    "name": "Marcos",
+    "abbreviation": "Mc",
+    "testament": "new",
+    "chapters": 16,
+    "verse_count": 678
+  },
+  {
+    "id": 42,
+    "slug": "lucas",
+    "name": "Lucas",
+    "abbreviation": "Lc",
+    "testament": "new",
+    "chapters": 24,
+    "verse_count": 1151
+  },
+  {
+    "id": 43,
+    "slug": "joao",
+    "name": "João",
+    "abbreviation": "Jo",
+    "testament": "new",
+    "chapters": 21,
+    "verse_count": 879
+  },
+  {
+    "id": 44,
+    "slug": "atos",
+    "name": "Atos",
+    "abbreviation": "At",
+    "testament": "new",
+    "chapters": 28,
+    "verse_count": 1007
+  },
+  {
+    "id": 45,
+    "slug": "romanos",
+    "name": "Romanos",
+    "abbreviation": "Rm",
+    "testament": "new",
+    "chapters": 16,
+    "verse_count": 433
+  },
+  {
+    "id": 46,
+    "slug": "1-corintios",
+    "name": "1 Coríntios",
+    "abbreviation": "1Co",
+    "testament": "new",
+    "chapters": 16,
+    "verse_count": 437
+  },
+  {
+    "id": 47,
+    "slug": "2-corintios",
+    "name": "2 Coríntios",
+    "abbreviation": "2Co",
+    "testament": "new",
+    "chapters": 13,
+    "verse_count": 257
+  },
+  {
+    "id": 48,
+    "slug": "galatas",
+    "name": "Gálatas",
+    "abbreviation": "Gl",
+    "testament": "new",
+    "chapters": 6,
+    "verse_count": 149
+  },
+  {
+    "id": 49,
+    "slug": "efesios",
+    "name": "Efésios",
+    "abbreviation": "Ef",
+    "testament": "new",
+    "chapters": 6,
+    "verse_count": 155
+  },
+  {
+    "id": 50,
+    "slug": "filipenses",
+    "name": "Filipenses",
+    "abbreviation": "Fp",
+    "testament": "new",
+    "chapters": 4,
+    "verse_count": 104
+  },
+  {
+    "id": 51,
+    "slug": "colossenses",
+    "name": "Colossenses",
+    "abbreviation": "Cl",
+    "testament": "new",
+    "chapters": 4,
+    "verse_count": 95
+  },
+  {
+    "id": 52,
+    "slug": "1-tessalonicenses",
+    "name": "1 Tessalonicenses",
+    "abbreviation": "1Ts",
+    "testament": "new",
+    "chapters": 5,
+    "verse_count": 89
+  },
+  {
+    "id": 53,
+    "slug": "2-tessalonicenses",
+    "name": "2 Tessalonicenses",
+    "abbreviation": "2Ts",
+    "testament": "new",
+    "chapters": 3,
+    "verse_count": 47
+  },
+  {
+    "id": 54,
+    "slug": "1-timoteo",
+    "name": "1 Timóteo",
+    "abbreviation": "1Tm",
+    "testament": "new",
+    "chapters": 6,
+    "verse_count": 113
+  },
+  {
+    "id": 55,
+    "slug": "2-timoteo",
+    "name": "2 Timóteo",
+    "abbreviation": "2Tm",
+    "testament": "new",
+    "chapters": 4,
+    "verse_count": 83
+  },
+  {
+    "id": 56,
+    "slug": "tito",
+    "name": "Tito",
+    "abbreviation": "Tt",
+    "testament": "new",
+    "chapters": 3,
+    "verse_count": 46
+  },
+  {
+    "id": 57,
+    "slug": "filemom",
+    "name": "Filemom",
+    "abbreviation": "Fm",
+    "testament": "new",
+    "chapters": 1,
+    "verse_count": 25
+  },
+  {
+    "id": 58,
+    "slug": "hebreus",
+    "name": "Hebreus",
+    "abbreviation": "Hb",
+    "testament": "new",
+    "chapters": 13,
+    "verse_count": 303
+  },
+  {
+    "id": 59,
+    "slug": "tiago",
+    "name": "Tiago",
+    "abbreviation": "Tg",
+    "testament": "new",
+    "chapters": 5,
+    "verse_count": 108
+  },
+  {
+    "id": 60,
+    "slug": "1-pedro",
+    "name": "1 Pedro",
+    "abbreviation": "1Pe",
+    "testament": "new",
+    "chapters": 5,
+    "verse_count": 105
+  },
+  {
+    "id": 61,
+    "slug": "2-pedro",
+    "name": "2 Pedro",
+    "abbreviation": "2Pe",
+    "testament": "new",
+    "chapters": 3,
+    "verse_count": 61
+  },
+  {
+    "id": 62,
+    "slug": "1-joao",
+    "name": "1 João",
+    "abbreviation": "1Jo",
+    "testament": "new",
+    "chapters": 5,
+    "verse_count": 105
+  },
+  {
+    "id": 63,
+    "slug": "2-joao",
+    "name": "2 João",
+    "abbreviation": "2Jo",
+    "testament": "new",
+    "chapters": 1,
+    "verse_count": 13
+  },
+  {
+    "id": 64,
+    "slug": "3-joao",
+    "name": "3 João",
+    "abbreviation": "3Jo",
+    "testament": "new",
+    "chapters": 1,
+    "verse_count": 14
+  },
+  {
+    "id": 65,
+    "slug": "judas",
+    "name": "Judas",
+    "abbreviation": "Jd",
+    "testament": "new",
+    "chapters": 1,
+    "verse_count": 25
+  },
+  {
+    "id": 66,
+    "slug": "apocalipse",
+    "name": "Apocalipse",
+    "abbreviation": "Ap",
+    "testament": "new",
+    "chapters": 22,
+    "verse_count": 404
+  }
+]
