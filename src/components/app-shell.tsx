@@ -65,7 +65,12 @@ export function AppShell({ children }: { children: ReactNode }) {
     ? "Leitura bíblica"
     : (pageNames[pathname] ?? "Selah");
 
-  const isActive = (to: string) => to === "/" ? pathname === "/" : to === "/ferramentas" ? ["/ferramentas", "/temas", "/paralelos", "/memorizar", "/estudo"].includes(pathname) : pathname.startsWith(to);
+  const isActive = (to: string) =>
+    to === "/"
+      ? pathname === "/"
+      : to === "/ferramentas"
+        ? ["/ferramentas", "/temas", "/paralelos", "/memorizar", "/estudo"].includes(pathname)
+        : pathname.startsWith(to);
 
   return (
     <div className="min-h-screen bg-background" data-app-ready={hydrated ? "true" : undefined}>
@@ -214,19 +219,21 @@ export function AppShell({ children }: { children: ReactNode }) {
         className="fixed inset-x-3 bottom-3 z-40 grid grid-cols-5 rounded-2xl border border-border bg-card/95 p-1.5 shadow-xl backdrop-blur-xl lg:hidden"
         aria-label="Navegação móvel"
       >
-        {navigation.filter(item => item.to !== "/busca").map((item) => (
-          <Link
-            key={item.to}
-            to={item.to}
-            className={cn(
-              "flex min-h-12 flex-col items-center justify-center gap-1 rounded-xl text-[0.65rem] font-medium text-muted-foreground",
-              isActive(item.to) && "bg-accent text-primary",
-            )}
-          >
-            <item.icon className="size-[1.05rem]" strokeWidth={1.8} aria-hidden="true" />
-            {item.label}
-          </Link>
-        ))}
+        {navigation
+          .filter((item) => item.to !== "/busca")
+          .map((item) => (
+            <Link
+              key={item.to}
+              to={item.to}
+              className={cn(
+                "flex min-h-12 flex-col items-center justify-center gap-1 rounded-xl text-[0.65rem] font-medium text-muted-foreground",
+                isActive(item.to) && "bg-accent text-primary",
+              )}
+            >
+              <item.icon className="size-[1.05rem]" strokeWidth={1.8} aria-hidden="true" />
+              {item.label}
+            </Link>
+          ))}
       </nav>
     </div>
   );

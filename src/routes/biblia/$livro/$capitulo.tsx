@@ -177,8 +177,20 @@ function BibleReaderPage() {
         </Link>
 
         <div className="mt-4 flex flex-wrap gap-3">
-          <Link to="/estudo" search={{ livro: book.slug, capitulo: chapter }} className="inline-flex min-h-11 items-center gap-2 rounded-xl border bg-card px-4 text-xs font-semibold text-primary hover:bg-accent"><NotebookPen className="size-4" /> Estudar este capítulo</Link>
-          <Link to="/paralelos" search={{ livroA: book.slug, capA: chapter, livroB: "joao", capB: 1 }} className="inline-flex min-h-11 items-center rounded-xl border bg-card px-4 text-xs font-semibold text-primary hover:bg-accent">Comparar com outra passagem</Link>
+          <Link
+            to="/estudo"
+            search={{ livro: book.slug, capitulo: chapter }}
+            className="inline-flex min-h-11 items-center gap-2 rounded-xl border bg-card px-4 text-xs font-semibold text-primary hover:bg-accent"
+          >
+            <NotebookPen className="size-4" /> Estudar este capítulo
+          </Link>
+          <Link
+            to="/paralelos"
+            search={{ livroA: book.slug, capA: chapter, livroB: "joao", capB: 1 }}
+            className="inline-flex min-h-11 items-center rounded-xl border bg-card px-4 text-xs font-semibold text-primary hover:bg-accent"
+          >
+            Comparar com outra passagem
+          </Link>
         </div>
 
         <header className="mt-5 rounded-2xl border border-border bg-card p-4 shadow-xs sm:p-5">
